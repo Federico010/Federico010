@@ -1,10 +1,85 @@
-# Federico Urbini
+<div align="center">
 
-**Robotics · Perception · Control · Autonomous Systems**
+# Hi, I'm Federico 👋
 
-M.Sc. student in Artificial Intelligence and Robotics at Sapienza University of Rome. My work focuses on perception and control for autonomous robots in uncertain environments.
+**Robotics · Perception · Control · Autonomous systems**
 
-## Technical Focus
+M.Sc. student in Artificial Intelligence and Robotics at Sapienza University of Rome.<br>
+I build robots that see, decide and act safely around people: from a gripper tested at ESA<br>
+to robot arms that hand objects to a human and bend around obstacles in real time.
 
-RGB-D and stereo perception · State estimation · Motion planning and control · Autonomous navigation  
-ROS 2 · Python · C++ · Gazebo/Ignition · Nav2
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo-F58113)
+![MoveIt 2](https://img.shields.io/badge/MoveIt_2-1E88E5)
+![Nav2](https://img.shields.io/badge/Nav2-2E7D32)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="380" align="center">🚧 <i>public code coming soon</i></td>
+<td>
+
+### 🤝 [Human-to-robot handover](https://github.com/Federico010/handover_thesis)
+**M.Sc. thesis · Thales Alenia Space.** A robot arm that takes an object from a person's hand: hand and object tracking from RGB-D cameras, grasp selection and reactive control, on a Franka FR3 and a KUKA iisy.
+
+</td>
+</tr>
+<tr>
+<td width="380"><a href="https://github.com/Federico010/ESA_GRASP"><img src="assets/grasp.gif" width="360" alt="Gecko-adhesive tentacle gripper capturing a floating target"/></a></td>
+<td>
+
+### 🛰️ [ESA GRASP](https://github.com/Federico010/ESA_GRASP)
+**ESA Orbital Robotics Lab.** Capturing a floating target with a gecko-adhesive tentacle gripper on a 3-DoF arm we built from scratch: stereo vision, drift-compensated trajectories, tested on air-bearing platforms.
+
+</td>
+</tr>
+<tr>
+<td width="380"><a href="https://github.com/Federico010/fr3-cbf-collision-avoidance"><img src="assets/cbf.gif" width="360" alt="Franka FR3 bending around an obstacle while tracking its trajectory"/></a></td>
+<td>
+
+### 🛡️ [Collision avoidance on a Franka FR3](https://github.com/Federico010/fr3-cbf-collision-avoidance)
+**Sponsored by Thales Alenia Space.** A depth camera measures the distance of every link to the obstacles, and a Control Barrier Function reshapes the motion in real time instead of stopping the robot.
+
+</td>
+</tr>
+<tr>
+<td width="380"><a href="https://github.com/Federico010/tiago-mobile-manipulation"><img src="assets/tiago.gif" width="360" alt="TIAGo grasping a bottle in a simulated laboratory"/></a></td>
+<td>
+
+### 🤖 [L.E.A., a TIAGo lab assistant](https://github.com/Federico010/tiago-mobile-manipulation)
+**Human-robot interaction.** Spoken requests, a 3D scene graph and a vision-language model that plans; role-aware safety checks, Nav2 navigation and point-cloud grasping.
+
+</td>
+</tr>
+<tr>
+<td width="380"><a href="https://github.com/PulsiP/CV_PR11_road_obstacle_identification"><img src="assets/road.png" width="360" alt="Uncertainty heatmap on a street scene"/></a></td>
+<td>
+
+### 🚗 [Road obstacle identification](https://github.com/PulsiP/CV_PR11_road_obstacle_identification)
+**Computer vision.** Segmentation networks that flag obstacles of unknown classes on the road, with conformal prediction to attach a statistical guarantee to every pixel.
+
+</td>
+</tr>
+<tr>
+<td width="380" align="center">🐝</td>
+<td>
+
+### 🐝 [Swarm robotics](https://github.com/Federico010/collrob-swarm-robotics)
+**Collective robotics.** Behaviour-based control of a ROS 2 robot swarm in Gazebo.
+
+</td>
+</tr>
+</table>
+
+## 🧭 Technical focus
+
+👁️ RGB-D and stereo perception · 📍 State estimation · 🦾 Motion planning and control · 🛡️ Safe human-robot interaction · 🗺️ Autonomous navigation
