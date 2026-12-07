@@ -61,10 +61,10 @@ to robot arms that hand objects to a human and bend around obstacles in real tim
 </td>
 </tr>
 <tr>
-<td width="380"><a href="https://github.com/PulsiP/CV_PR11_road_obstacle_identification"><img src="assets/road.png" width="360" alt="Uncertainty heatmap on a street scene"/></a></td>
+<td width="380"><a href="https://github.com/Federico010/road-obstacle-identification"><img src="assets/road.png" width="360" alt="Uncertainty heatmap on a street scene"/></a></td>
 <td>
 
-### 🚗 [Road obstacle identification](https://github.com/PulsiP/CV_PR11_road_obstacle_identification)
+### 🚗 [Road obstacle identification](https://github.com/Federico010/road-obstacle-identification)
 **Computer vision.** Segmentation networks that flag obstacles of unknown classes on the road, with conformal prediction to attach a statistical guarantee to every pixel.
 
 </td>
