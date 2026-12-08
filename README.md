@@ -25,11 +25,11 @@ to robot arms that hand objects to a human and bend around obstacles in real tim
 
 <table>
 <tr>
-<td width="380" align="center">🚧 <i>public code coming soon</i></td>
+<td width="380" align="center"><a href="https://github.com/Federico010/kuka-iisy-handover"><img src="assets/kuka.gif" width="260" alt="KUKA iisy taking a roll of tape from an open hand and giving it back"/></a></td>
 <td>
 
-### 🤝 [Human-to-robot handover](https://github.com/Federico010/handover_thesis)
-**M.Sc. thesis · Thales Alenia Space.** A robot arm that takes an object from a person's hand: hand and object tracking from RGB-D cameras, grasp selection and reactive control, on a Franka FR3 and a KUKA iisy.
+### 🤝 [Human-to-robot handover](https://github.com/Federico010/kuka-iisy-handover)
+**M.Sc. thesis · Thales Alenia Space.** A robot arm that takes an object from a person's hand and gives it back: hand and object tracking on two RealSense cameras, a 3D-printed passive snap gripper, voice commands and smooth hand following. KUKA iisy code: [kuka-iisy-handover](https://github.com/Federico010/kuka-iisy-handover); the Franka FR3 version is coming.
 
 </td>
 </tr>
