@@ -8,6 +8,8 @@ M.Sc. student in Artificial Intelligence and Robotics at Sapienza University of 
 I build robots that see, decide and act safely around people: from a gripper tested at ESA<br>
 to robot arms that hand objects to a human and bend around obstacles in real time.
 
+<a href="https://www.linkedin.com/in/federico-urbini-6b3b2a308/"><img src="https://img.shields.io/badge/LinkedIn-Federico_Urbini-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
