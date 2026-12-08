@@ -85,7 +85,7 @@ to robot arms that hand objects to a human and bend around obstacles in real tim
 <td>
 
 ### 🩺 [Breast cancer risk with hypercomplex networks](https://github.com/Federico010/breast-cancer-hypercomplex)
-**Medical imaging.** Hypercomplex networks read the CC and MLO views of a breast together. Re-measured on held-out mammograms (AUC 0.74), after finding that the old test set was part of the training set and that the explanations came from an untrained network.
+**Medical imaging.** Hypercomplex networks read the CC and MLO views of a breast together. Re-measured on the validation mammograms (AUC 0.74), after finding that the old test set was part of the training set and that the explanations came from an untrained network.
 
 </td>
 </tr>
