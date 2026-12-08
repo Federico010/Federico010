@@ -80,6 +80,24 @@ to robot arms that hand objects to a human and bend around obstacles in real tim
 
 </td>
 </tr>
+<tr>
+<td width="380" align="center"><a href="https://github.com/Federico010/breast-cancer-hypercomplex"><img src="assets/breast.gif" width="360" alt="Mammography validation cases with the biopsy result and two networks' malignancy probabilities"/></a></td>
+<td>
+
+### 🩺 [Breast cancer risk with hypercomplex networks](https://github.com/Federico010/breast-cancer-hypercomplex)
+**Medical imaging.** Hypercomplex networks read the CC and MLO views of a breast together. Re-measured on held-out mammograms (AUC 0.74), after finding that the old test set was part of the training set and that the explanations came from an untrained network.
+
+</td>
+</tr>
+<tr>
+<td width="380" align="center"><a href="https://github.com/Federico010/multilingual-nlp"><img src="assets/nlp.gif" width="360" alt="Archaic Italian sentences rewritten in modern Italian by three systems, with human scores"/></a></td>
+<td>
+
+### 🌍 [Multilingual NLP](https://github.com/Federico010/multilingual-nlp)
+**NLP.** A graph network over 10 Wikipedia editions against ELECTRA to tell how cultural an item is, and archaic-to-modern Italian with MT pivots, LoRA and 4-bit LLMs, judged by LLMs checked against our own scores.
+
+</td>
+</tr>
 </table>
 
 ## 🧭 Technical focus
