@@ -70,11 +70,11 @@ to robot arms that hand objects to a human and bend around obstacles in real tim
 </td>
 </tr>
 <tr>
-<td width="380" align="center">🐝</td>
+<td width="380" align="center"><a href="https://github.com/Federico010/collrob-swarm-robotics"><img src="assets/swarm.gif" width="360" alt="20 simulated robots forming clusters"/></a></td>
 <td>
 
 ### 🐝 [Swarm robotics](https://github.com/Federico010/collrob-swarm-robotics)
-**Collective robotics.** Behaviour-based control of a ROS 2 robot swarm in Gazebo.
+**Collective robotics.** Collision avoidance, wall following, room cleaning and a 20-robot aggregation swarm in ROS 2 and Gazebo, re-tested headless in simulation: the blind swarm lidar and the other bugs found are fixed.
 
 </td>
 </tr>
