@@ -98,6 +98,15 @@ to robot arms that hand objects to a human and bend around obstacles in real tim
 
 </td>
 </tr>
+<tr>
+<td width="380" align="center"><a href="https://github.com/Federico010/flood-mapping-sar"><img src="assets/flood.gif" width="300" alt="Sentinel-1 radar before and after a flood, flood mask and risk map"/></a></td>
+<td>
+
+### 🌊 [Flood mapping with Sentinel-1 SAR](https://github.com/Federico010/flood-mapping-sar)
+**Remote sensing.** The 2024 Emilia-Romagna floods mapped from radar in Google Earth Engine (Otsu on the backscatter drop, several indicators voting), cross-checked with Sentinel-2 and turned into hazard x vulnerability risk maps. Re-run end to end for both events.
+
+</td>
+</tr>
 </table>
 
 ## 🧭 Technical focus
