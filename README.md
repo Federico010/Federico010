@@ -107,6 +107,15 @@ to robot arms that hand objects to a human and bend around obstacles in real tim
 
 </td>
 </tr>
+<tr>
+<td width="380" align="center"><a href="https://github.com/Federico010/unicycle-controller-obstacle-avoidance"><img src="assets/controller.gif" width="360" alt="Unicycle robot following a path and avoiding obstacles"/></a></td>
+<td>
+
+### 🧭 [Path following and obstacle avoidance in C++](https://github.com/Federico010/unicycle-controller-obstacle-avoidance)
+**C++ / ROS 2.** A unicycle controller that follows a planner's path and avoids, with the laser, obstacles the planner does not know about. Both evaluation tests reach the goal with no collision.
+
+</td>
+</tr>
 </table>
 
 ## 🧭 Technical focus
